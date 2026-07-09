@@ -7,11 +7,11 @@ import instagram from "./assets/instagram.svg";
 function App() {
   return (
     <main className="flex min-h-screen items-center justify-center">
-      <div className="flex max-w-4xl flex-col gap-8 px-6 py-16 md:flex-row">
+      <div className="flex max-w-4xl flex-col items-center gap-8 px-6 py-16 md:flex-row md:items-start">
         <img src={awj5} className="h-[250px] w-72 shrink-0" alt="Koala illustration" />
 
-        <div className="flex flex-col gap-8 [&_strong]:font-semibold [&>p>a]:underline [&>p>a]:underline-offset-2">
-          <hgroup>
+        <div className="flex flex-col gap-8 [&_strong]:font-semibold [&>p]:text-center md:[&>p]:text-left [&>p>a]:underline [&>p>a]:underline-offset-2">
+          <hgroup className="text-center md:text-left">
             <h1 className="text-3xl font-bold">Adam Johnson</h1>
             <h2 className="text-xl font-medium">Product Engineer</h2>
           </hgroup>
@@ -56,7 +56,7 @@ function App() {
             View some of my work <SquareArrowOutUpRight size={20} />
           </a>
 
-          <div className="flex gap-6 md:gap-5 [&_img]:size-6">
+          <div className="flex justify-center gap-6 md:justify-start md:gap-5 [&_img]:size-6">
             <a href="https://github.com/awj5" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <img src={gitHub} alt="GitHub" />
             </a>
