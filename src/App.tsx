@@ -8,7 +8,7 @@ function App() {
   return (
     <main className="flex min-h-screen items-center justify-center">
       <div className="flex max-w-4xl flex-col gap-8 px-6 py-16 md:flex-row">
-        <img src={awj5} className="h-[250px] w-72" alt="Koala illustration" />
+        <img src={awj5} className="h-[250px] w-72 shrink-0" alt="Koala illustration" />
 
         <div className="flex flex-col gap-8 [&_strong]:font-semibold [&>p>a]:underline [&>p>a]:underline-offset-2">
           <hgroup>
@@ -51,12 +51,12 @@ function App() {
             href="https://www.behance.net/adamwjohnson5"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 rounded-lg bg-black px-4 py-3 text-white transition-opacity duration-300 ease-in-out hover:opacity-50 focus:opacity-50 active:opacity-25 md:w-fit md:py-2"
+            className="flex items-center justify-center gap-2 rounded-lg bg-black px-4 py-3 font-medium text-white transition-opacity duration-300 ease-in-out hover:opacity-50 focus:opacity-50 active:opacity-25 md:w-fit md:py-2"
           >
             View some of my work <SquareArrowOutUpRight size={20} />
           </a>
 
-          <div className="flex gap-6 md:gap-4 [&_img]:size-6">
+          <div className="flex gap-6 md:gap-5 [&_img]:size-6">
             <a href="https://github.com/awj5" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <img src={gitHub} alt="GitHub" />
             </a>
