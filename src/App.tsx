@@ -18,18 +18,15 @@ function App() {
 
           <div className="flex flex-col gap-6 [&_strong]:font-semibold [&>p]:text-center md:[&>p]:text-left">
             <p>
-              I&apos;m a Sydney-based product and technology lead with experience across creative studios, big tech and
-              startups.
+              I&apos;m a Sydney-based product and technology lead with experience across creative studios, startups and big tech.
             </p>
 
             <p>
-              I work across product, design and engineering, shaping what gets built and why, then writing the code to
-              ship it.
+              I work across product strategy, design and engineering. I like working out what’s worth building as much as I like building it.
             </p>
 
             <p>
-              I&apos;ve worked in-house at <strong>Apple</strong> and <strong>Powerhouse</strong>, and with clients
-              across arts and culture, including <strong>Jeffrey Deitch</strong>, <strong>Doug Aitken</strong>,{" "}
+              I&apos;ve worked in-house at <strong>Apple</strong> and <strong>Powerhouse</strong> and run an independent digital studio in New York, working with artists, designers and brands including <strong>Jeffrey Deitch</strong>, <strong>Doug Aitken</strong>,{" "}
               <strong>V Magazine</strong>, <strong>Craig &amp; Karl</strong> and <strong>Supreme</strong>.
             </p>
           </div>
